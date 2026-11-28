@@ -1,6 +1,6 @@
 <img align="right" src="https://avatars.githubusercontent.com/u/82268213?v=4" width="132" alt="Rajdeep Putta" />
 
-### Hi, I'm Rajdeep Putta.
+### Hi, I'm Rajdeep.
 
 <em>Experienced machine learning, deep learning and agentic engineer.</em>
 
